@@ -1,0 +1,4 @@
+interface:
+  display_name: "播客拆分"
+  short_description: "用 ffmpeg 按时间轴拆分大播客并校验每段小于 200MB"
+  default_prompt: "Use $podcast-split-ffmpeg to split a large podcast file at timeline markers with ffmpeg and keep every part under 200MB."
